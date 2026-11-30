@@ -1,0 +1,57 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+ #snakeboard {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      }
+.end {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  font-size: 100px;
+  font-family: 'Bungee', cursive;
+  color: red;
+  font-weight: bold;
+  text-align: center;
+  top: 30%;
+  z-index: 200;
+  display: none;
+}
+.backop {
+  background-color: grey;
+  opacity: 0.5;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  z-index: 100;
+  display: none;
+}
+.but {
+  width: 300px;
+    height: 82px;
+    background-color: silver;
+    text-align: center;
+    line-height: 30px;
+    margin: auto;
+    font-size: 65px;
+  line-height: 30px;
+}
+.onn {
+  display: block;
+}
+.res {
+  font-size: 30px;
+  text-decoration: none;
+  border: 1px solid black;
+  background-color: #6e6e6e;
+  width: 245px;
+  height: 45px;
+  display: block;
+  color: white;
+  line-height: 45px;
+  margin: auto;
+}
